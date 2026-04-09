@@ -1,0 +1,26 @@
+.tamanho{
+    height: 250px;
+}
+
+.tamanho2{
+    height: 100px;
+}
+
+
+.btn-primary, .bg-primary{
+    background-color: #5A0F1C !important;
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color:#7A1E2C;
+}
+
+.bg-light{
+    background-color:#7A1E2C !important;
+}
+
+.bg-sucess{
+    background-color:#E8D9A8 !important;
+}
+
